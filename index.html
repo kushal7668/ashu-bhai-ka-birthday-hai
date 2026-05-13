@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Funny Birthday</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Confetti -->
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+
+  <!-- PAGE 1 -->
+  <section class="page active" id="page1">
+
+    <div class="warning-box">
+
+      <h1>⚠ SYSTEM WARNING ⚠</h1>
+
+      <p class="sub">
+        YOUR DEVICE HAS BEEN SELECTED <br>
+        FOR A SPECIAL BIRTHDAY MISSION 🎂
+      </p>
+
+      <div class="danger">
+        THREAT LEVEL : 100%
+      </div>
+
+      <ul>
+        <li>✔ Excessive Birthday Fun Detected</li>
+        <li>✔ Cake Calories Incoming</li>
+        <li>✔ Age Increase in Progress</li>
+        <li>✔ No Escape Possible</li>
+      </ul>
+
+      <button onclick="nextPage(2)">
+        CONTINUE IF YOU DARE 💀
+      </button>
+
+    </div>
+
+  </section>
+
+  <!-- PAGE 2 -->
+  <section class="page" id="page2">
+
+    <div class="fun-box">
+
+      <h1>WAIT WAIT WAIT... 😂</h1>
+
+      <h2>ARE YOU REALLY THIS OLD?</h2>
+
+      <p>Answer this impossible question 👇</p>
+
+      <div class="quiz">
+
+        <label><input type="radio"> 10 (Still kid 😭)</label>
+        <label><input type="radio"> 18 (Teenager 😂)</label>
+        <label><input type="radio"> 25 (Young Blood 😎)</label>
+        <label><input type="radio"> 100 (Dinosaur 🦖)</label>
+
+      </div>
+
+      <div class="btns">
+
+        <button onclick="nextPage(3)">
+          Submit
+        </button>
+
+        <button id="runaway">
+          NOOO 😭
+        </button>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- PAGE 3 -->
+  <section class="page" id="page3">
+
+    <div class="birthday-box">
+
+      <h1 class="happy">
+        🎉 HAPPY BIRTHDAY 🎉
+      </h1>
+
+      <p class="wish">
+        Tu officially buddha ho gaya 😂👴
+      </p>
+
+      <!-- PHOTO -->
+      <img src="photo.jpg.jpeg" class="photo">
+
+      <h2 class="faaah">
+        FAAAAH 😂
+      </h2>
+
+      <button onclick="playSound()">
+        PLAY FAAAH SOUND 🔊
+      </button>
+
+      <audio id="memeSound">
+        <source src="faah.mp3.mpeg" type="audio/mp3">
+      </audio>
+
+    </div>
+
+  </section>
+
+<script src="script.js"></script>
+</body>
+</html>
